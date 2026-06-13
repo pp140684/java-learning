@@ -1,0 +1,13 @@
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/events/GameEvent.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/events/MarketSlowdownEvent.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Company.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Employee.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Tester.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/ui/ConsoleUI.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Designer.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Manager.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/Main.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Project.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/engine/GameEngine.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/events/BonusEvent.java
+/workspaces/java-learning/my-java-app/src/main/java/com/university/techcorp/domain/Developer.java
